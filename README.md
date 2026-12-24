@@ -13,12 +13,17 @@ Actualmente trabajo en BDG, S.A., en los servicios de facturación electrónica 
 
 ### Proyectos
 
-| Proyecto | Descripción | Tecnologías |
-| :-- | :-- | :-- |
-| [**Eclesia**](https://cemayen.com/proyectos/eclesia/) | Gestión parroquial: personas, agenda, documentos y permisos. En desarrollo. | .NET, Blazor, PostgreSQL |
-| [**Dashboard Mundial 2026**](https://dashboard-fifa2026-spa.onrender.com/) | Partidos, sedes y comparación de selecciones, con filtros que se comparten por enlace. | React, TypeScript, Zod |
-| [**Ferretería Torre Fuerte**](https://cemayen.com/proyectos/torre-fuerte/) | Catálogo con lista para cotizar por WhatsApp. En desarrollo. | Astro, TypeScript, Cloudflare |
-| [**Count Things**](https://play.google.com/store/apps/details?id=com.cemayen.rncountthings) | Contador para Android, publicado en Google Play. | React Native, TypeScript |
+**[Eclesia](https://cemayen.com/proyectos/eclesia/)** · .NET, Blazor, PostgreSQL<br>
+Gestión parroquial: personas, agenda, documentos y permisos. En desarrollo.
+
+**[Dashboard Mundial 2026](https://dashboard-fifa2026-spa.onrender.com/)** · React, TypeScript, Zod<br>
+Partidos, sedes y comparación de selecciones, con filtros que se comparten por enlace.
+
+**[Ferretería Torre Fuerte](https://cemayen.com/proyectos/torre-fuerte/)** · Astro, TypeScript, Cloudflare<br>
+Catálogo con lista para cotizar por WhatsApp. En desarrollo.
+
+**[Count Things](https://play.google.com/store/apps/details?id=com.cemayen.rncountthings)** · React Native, TypeScript<br>
+Contador para Android, publicado en Google Play.
 
 <sub>El código de estos proyectos es privado; los enlaces llevan a su demo o a su página.</sub>
 
@@ -31,10 +36,10 @@ Actualmente trabajo en BDG, S.A., en los servicios de facturación electrónica 
 
 ### Trayectoria
 
-| Periodo | Puesto | Organización |
-| :-- | :-- | :-- |
-| 2023 – hoy | Ingeniero de software full stack | BDG, S.A. · Walmart Centroamérica |
-| 2023 – hoy | Docente universitario | Universidad Mariano Gálvez |
-| 2020 – 2023 | Director de Informática | INFOM |
-| 2019 – 2020 | Ingeniero de desarrollo | BDG, S.A. · Banco G&T Continental |
-| 2016 – 2019 | Analista programador | INGUAT |
+| Periodo | Puesto |
+| :-- | :-- |
+| 2023 – hoy | **Ingeniero de software full stack**<br>BDG, S.A. · Walmart Centroamérica |
+| 2023 – hoy | **Docente universitario**<br>Universidad Mariano Gálvez |
+| 2020 – 2023 | **Director de Informática**<br>INFOM |
+| 2019 – 2020 | **Ingeniero de desarrollo**<br>BDG, S.A. · Banco G&T Continental |
+| 2016 – 2019 | **Analista programador**<br>INGUAT |
