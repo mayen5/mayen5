@@ -1,60 +1,40 @@
-# 💼 Carmelo Mayén
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/encabezado-oscuro.png">
+  <img src="assets/encabezado-claro.png" alt="Carmelo Mayén. Ingeniero de software full stack: .NET, Node.js y React.">
+</picture>
 
-### 👨‍💻 FullStack Software Engineer
+<br>
 
----
+Desarrollo aplicaciones empresariales, APIs e integraciones entre sistemas. He trabajado en comercio minorista, banca y sector público, y tengo una maestría en Seguridad Informática.
 
-Soy Ingeniero de Software FullStack con amplia experiencia en tecnologías modernas de desarrollo. Actualmente, formo parte del equipo de Walmart a través de BDG, S.A., donde contribuyo al desarrollo de soluciones innovadoras que impactan en el comercio global.
+Actualmente trabajo en BDG, S.A., en los servicios de facturación electrónica de Walmart para Guatemala, El Salvador y Costa Rica. También soy docente en la Universidad Mariano Gálvez de Guatemala.
 
----
+[Sitio web](https://cemayen.com) · [LinkedIn](https://www.linkedin.com/in/mayen5/) · [Correo](mailto:carmelo5mayen@gmail.com)
 
-I'm a FullStack Software Engineer with extensive experience in modern development technologies. Currently, I am part of the Walmart team through BDG, S.A., where I contribute to developing innovative solutions that impact global commerce.
+### Proyectos
 
----
+| Proyecto | Descripción | Tecnologías |
+| :-- | :-- | :-- |
+| [**Eclesia**](https://cemayen.com/proyectos/eclesia/) | Gestión parroquial: personas, agenda, documentos y permisos. En desarrollo. | .NET, Blazor, PostgreSQL |
+| [**Dashboard Mundial 2026**](https://dashboard-fifa2026-spa.onrender.com/) | Partidos, sedes y comparación de selecciones, con filtros que se comparten por enlace. | React, TypeScript, Zod |
+| [**Ferretería Torre Fuerte**](https://cemayen.com/proyectos/torre-fuerte/) | Catálogo con lista para cotizar por WhatsApp. En desarrollo. | Astro, TypeScript, Cloudflare |
+| [**Count Things**](https://play.google.com/store/apps/details?id=com.cemayen.rncountthings) | Contador para Android, publicado en Google Play. | React Native, TypeScript |
 
-## 🚀 Tecnologías y Herramientas | Technologies and Tools
+<sub>El código de estos proyectos es privado; los enlaces llevan a su demo o a su página.</sub>
 
-### Lenguajes de Programación | Programming Languages
-- **JavaScript / TypeScript**
-- **Node.js**
-- **C#**
-- **SQL**
+### Tecnologías
 
-### Frontend
-- **React**
-- **Angular**
-- **HTML5**
-- **CSS3**
-- **SASS**
+**Backend** &nbsp; C#, .NET, Node.js<br>
+**Frontend** &nbsp; TypeScript, React, Angular<br>
+**Datos** &nbsp; SQL Server, PostgreSQL, MySQL, MongoDB, Redis<br>
+**Herramientas** &nbsp; Docker, Git
 
-### Backend
-- **Node.js**
-- **Express.js**
-- **ASP.NET**
+### Trayectoria
 
-### Bases de Datos | Databases
-- **SQL Server**
-- **MySQL**
-- **MongoDB**
-
-### Herramientas y Otros | Tools and Others
-- **Git / GitHub**
-- **Docker**
-- **JIRA**
-- **Visual Studio / VS Code**
-
----
-
-## 📊 Estadísticas de GitHub | GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mayen5&show_icons=true&theme=radical)
-
----
-
-## 🌐 Contacto | Contact
-
-- **Correo Electrónico | Email:** [carmelo5mayen@gmail.com](mailto:carmelo5mayen@gmail.com)
-- **LinkedIn:** [Carmelo Mayém](https://linkedin.com/in/mayen5)
-- **Página Web | Website:** [https://cv.cemayen.com](https://cv.cemayen.com)
-
----
+| Periodo | Puesto | Organización |
+| :-- | :-- | :-- |
+| 2023 – hoy | Ingeniero de software full stack | BDG, S.A. · Walmart Centroamérica |
+| 2023 – hoy | Docente universitario | Universidad Mariano Gálvez |
+| 2020 – 2023 | Director de Informática | INFOM |
+| 2019 – 2020 | Ingeniero de desarrollo | BDG, S.A. · Banco G&T Continental |
+| 2016 – 2019 | Analista programador | INGUAT |
