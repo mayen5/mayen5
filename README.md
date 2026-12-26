@@ -1,9 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/encabezado-movil.svg">
   <img src="assets/encabezado.svg" width="824" alt="Software para facturar, cotizar y administrar. Carmelo Mayén, ingeniero de software full stack. Trayectoria: BDG, para Walmart, desde 2023; Universidad Mariano Gálvez, docente, desde 2023; INFOM, director de Informática, 2020 a 2023; BDG, para Banco G&T, 2019 a 2020; INGUAT, analista programador, 2016 a 2019; Ministerio de Salud, facilitador de informática, 2012 a 2014.">
 </picture>
-
-<br><br>
+</p>
 
 Desarrollo servicios de facturación electrónica para Walmart en Guatemala, El Salvador y Costa Rica, como parte de BDG, S.A. Trabajo con C#, .NET, Node.js, TypeScript, React y SQL Server.
 
