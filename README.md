@@ -1,45 +1,29 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/encabezado-oscuro.png">
-  <img src="assets/encabezado-claro.png" alt="Carmelo Mayén. Ingeniero de software full stack: .NET, Node.js y React.">
+  <source media="(max-width: 600px)" srcset="assets/encabezado-movil.svg">
+  <img src="assets/encabezado.svg" width="824" alt="Software para facturar, cotizar y administrar. Carmelo Mayén, ingeniero de software full stack. Trayectoria: BDG, para Walmart, desde 2023; Universidad Mariano Gálvez, docente, desde 2023; INFOM, director de Informática, 2020 a 2023; BDG, para Banco G&T, 2019 a 2020; INGUAT, analista programador, 2016 a 2019; Ministerio de Salud, facilitador de informática, 2012 a 2014.">
 </picture>
 
-<br>
+<br><br>
 
-Desarrollo aplicaciones empresariales, APIs e integraciones entre sistemas. He trabajado en comercio minorista, banca y sector público, y tengo una maestría en Seguridad Informática.
+Desarrollo servicios de facturación electrónica para Walmart en Guatemala, El Salvador y Costa Rica, como parte de BDG, S.A. Trabajo con C#, .NET, Node.js, TypeScript, React y SQL Server.
 
-Actualmente trabajo en BDG, S.A., en los servicios de facturación electrónica de Walmart para Guatemala, El Salvador y Costa Rica. También soy docente en la Universidad Mariano Gálvez de Guatemala.
+También soy docente en la Universidad Mariano Gálvez y tengo una maestría en Seguridad Informática.
 
-[Sitio web](https://cemayen.com) · [LinkedIn](https://www.linkedin.com/in/mayen5/) · [Correo](mailto:carmelo5mayen@gmail.com)
+**[cemayen.com](https://cemayen.com)** &nbsp;&nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/mayen5/)** &nbsp;&nbsp;&nbsp; **[Correo](mailto:carmelo5mayen@gmail.com)**
 
 ### Proyectos
 
-**[Eclesia](https://cemayen.com/proyectos/eclesia/)** · .NET, Blazor, PostgreSQL<br>
-Gestión parroquial: personas, agenda, documentos y permisos. En desarrollo.
+<a href="https://cemayen.com/proyectos/eclesia/"><img src="assets/eclesia.webp" width="410" alt="Eclesia: gestión parroquial con .NET y Blazor"></a>
+<a href="https://cemayen.com/proyectos/torre-fuerte/"><img src="assets/torre-fuerte.webp" width="410" alt="Ferretería Torre Fuerte: catálogo y cotización por WhatsApp, con Astro y TypeScript"></a>
+<a href="https://dashboard-fifa2026-spa.onrender.com/"><img src="assets/mundial.webp" width="410" alt="Mundial 2026: partidos, sedes y comparación de selecciones, con React y TypeScript"></a>
+<a href="https://play.google.com/store/apps/details?id=com.cemayen.rncountthings"><img src="assets/count-things.webp" width="410" alt="Count Things: contador para Android en Google Play, con React Native"></a>
 
-**[Dashboard Mundial 2026](https://dashboard-fifa2026-spa.onrender.com/)** · React, TypeScript, Zod<br>
-Partidos, sedes y comparación de selecciones, con filtros que se comparten por enlace.
+Cada portada abre la demo o la página del proyecto. Eclesia y Torre Fuerte están en desarrollo.
 
-**[Ferretería Torre Fuerte](https://cemayen.com/proyectos/torre-fuerte/)** · Astro, TypeScript, Cloudflare<br>
-Catálogo con lista para cotizar por WhatsApp. En desarrollo.
+<details>
+<summary>In English</summary>
+<br>
 
-**[Count Things](https://play.google.com/store/apps/details?id=com.cemayen.rncountthings)** · React Native, TypeScript<br>
-Contador para Android, publicado en Google Play.
+I build electronic invoicing services for Walmart in Guatemala, El Salvador and Costa Rica, as part of BDG, S.A. I work with C#, .NET, Node.js, TypeScript, React and SQL Server. I also teach at Universidad Mariano Gálvez and hold a master's degree in information security.
 
-<sub>El código de estos proyectos es privado; los enlaces llevan a su demo o a su página.</sub>
-
-### Tecnologías
-
-**Backend** &nbsp; C#, .NET, Node.js<br>
-**Frontend** &nbsp; TypeScript, React, Angular<br>
-**Datos** &nbsp; SQL Server, PostgreSQL, MySQL, MongoDB, Redis<br>
-**Herramientas** &nbsp; Docker, Git
-
-### Trayectoria
-
-| Periodo | Puesto |
-| :-- | :-- |
-| 2023 – hoy | **Ingeniero de software full stack**<br>BDG, S.A. · Walmart Centroamérica |
-| 2023 – hoy | **Docente universitario**<br>Universidad Mariano Gálvez |
-| 2020 – 2023 | **Director de Informática**<br>INFOM |
-| 2019 – 2020 | **Ingeniero de desarrollo**<br>BDG, S.A. · Banco G&T Continental |
-| 2016 – 2019 | **Analista programador**<br>INGUAT |
+</details>
